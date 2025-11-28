@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AFBllSuJUY4y4NEN4N9+64WD5YnvQl5broQRPUs/qb0=",
+  "Source": "MockApiServer",
+  "BasePath": "_content/MockApiServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
